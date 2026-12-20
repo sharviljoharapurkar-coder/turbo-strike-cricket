@@ -1,0 +1,1514 @@
+[
+  [
+    {
+      "cat": "Scoreboard puzzles",
+      "prompt": "At 17.4 overs in a T20, how many legal balls remain?",
+      "options": [
+        "14",
+        "16",
+        "18"
+      ],
+      "fact": "Two balls finish the 18th over, then two full overs remain."
+    },
+    {
+      "cat": "Scoreboard puzzles",
+      "prompt": "A batter reaches 54 off 36 balls. What is the strike rate?",
+      "options": [
+        "150",
+        "135",
+        "162"
+      ],
+      "fact": "Divide 54 by 36 and multiply by 100."
+    },
+    {
+      "cat": "Scoreboard puzzles",
+      "prompt": "A bowler concedes 21 in 3.3 overs. What is the economy rate?",
+      "options": [
+        "6.00",
+        "6.36",
+        "7.00"
+      ],
+      "fact": "Three overs and three balls equal 3½ overs. Divide 21 by 3½."
+    },
+    {
+      "cat": "Scoreboard puzzles",
+      "prompt": "Chasing 181, a side is 127 after 14 overs in a T20. What rate is needed?",
+      "options": [
+        "9 per over",
+        "8 per over",
+        "10 per over"
+      ],
+      "fact": "They need 54 runs from six overs."
+    },
+    {
+      "cat": "Scoreboard puzzles",
+      "prompt": "The score is 99 after 16.3 overs. What is the run rate?",
+      "options": [
+        "6.00",
+        "6.07",
+        "6.19"
+      ],
+      "fact": "That is 99 runs from 99 balls, or six per over."
+    },
+    {
+      "cat": "Scoreboard puzzles",
+      "prompt": "A batter scores 72, including six fours and three sixes. How many runs came from other shots?",
+      "options": [
+        "30",
+        "24",
+        "36"
+      ],
+      "fact": "The boundaries account for 24 plus 18 runs."
+    },
+    {
+      "cat": "Scoreboard puzzles",
+      "prompt": "A bowler takes 4 wickets for 28 runs. What is the bowling average for that spell?",
+      "options": [
+        "7",
+        "4",
+        "14"
+      ],
+      "fact": "Bowling average is runs conceded per wicket."
+    },
+    {
+      "cat": "Scoreboard puzzles",
+      "prompt": "A bowler takes three wickets in eight full overs. What is the bowling strike rate?",
+      "options": [
+        "16 balls",
+        "24 balls",
+        "18 balls"
+      ],
+      "fact": "Eight overs contain 48 legal balls. Divide by three wickets."
+    },
+    {
+      "cat": "Scoreboard puzzles",
+      "prompt": "A batter makes 40, 60 not out and 20. What is the batting average?",
+      "options": [
+        "60",
+        "40",
+        "50"
+      ],
+      "fact": "The total is 120, but the batter was dismissed only twice."
+    },
+    {
+      "cat": "Scoreboard puzzles",
+      "prompt": "A team needs 13 off the final over. The first three balls go 4, 1, 2. What remains?",
+      "options": [
+        "6 off 3",
+        "5 off 3",
+        "7 off 3"
+      ],
+      "fact": "Those seven runs leave six to win from three balls."
+    },
+    {
+      "cat": "Scoreboard puzzles",
+      "prompt": "The target is 156. The score is 154 and the next ball is a wide with no running. What is needed now?",
+      "options": [
+        "1 run",
+        "2 runs",
+        "Nothing"
+      ],
+      "fact": "The wide makes it 155. The batting side still needs one to win."
+    },
+    {
+      "cat": "Scoreboard puzzles",
+      "prompt": "How many team runs come from a no-ball struck for six?",
+      "options": [
+        "7",
+        "6",
+        "8"
+      ],
+      "fact": "The batter gets six and the team also gets the no-ball penalty."
+    },
+    {
+      "cat": "Scoreboard puzzles",
+      "prompt": "A wide goes straight to the rope untouched. How many wides are scored?",
+      "options": [
+        "5",
+        "4",
+        "1"
+      ],
+      "fact": "The one-run penalty and four boundary runs are all wides."
+    },
+    {
+      "cat": "Scoreboard puzzles",
+      "prompt": "An over has two wides, one no-ball and six legal balls. How many deliveries were sent down?",
+      "options": [
+        "9",
+        "8",
+        "7"
+      ],
+      "fact": "None of the three illegal deliveries uses up a legal ball."
+    },
+    {
+      "cat": "Scoreboard puzzles",
+      "prompt": "A pair adds 82 runs. One makes 38 and the other 37 in that stand. How many extras?",
+      "options": [
+        "7",
+        "5",
+        "9"
+      ],
+      "fact": "Subtract both batters’ contributions from the partnership."
+    },
+    {
+      "cat": "Scoreboard puzzles",
+      "prompt": "India make 325 and their opponents make 247. If India bat again and add 160, what is the target?",
+      "options": [
+        "239",
+        "238",
+        "237"
+      ],
+      "fact": "The first-innings lead is 78. Add 160 and one more to win."
+    },
+    {
+      "cat": "Scoreboard puzzles",
+      "prompt": "A team scores 410. Its opponents make 180 and follow on for 200. What is the winning margin?",
+      "options": [
+        "An innings and 30 runs",
+        "30 wickets",
+        "An innings and 10 runs"
+      ],
+      "fact": "The two innings together total 380, still 30 short of 410."
+    },
+    {
+      "cat": "Scoreboard puzzles",
+      "prompt": "A side reaches its target with six wickets down. How many wickets does it win by?",
+      "options": [
+        "4",
+        "5",
+        "6"
+      ],
+      "fact": "In a full eleven, ten wickets can fall. Four remain."
+    },
+    {
+      "cat": "Scoreboard puzzles",
+      "prompt": "A T20 chase ends at 18.2 overs. How many balls were unused?",
+      "options": [
+        "10",
+        "8",
+        "12"
+      ],
+      "fact": "Four balls remain in the 19th over plus six in the last."
+    },
+    {
+      "cat": "Scoreboard puzzles",
+      "prompt": "A team makes 264 in 48 overs. How many runs per over is that?",
+      "options": [
+        "5.5",
+        "5.4",
+        "6.5"
+      ],
+      "fact": "Five runs per over make 240. Another 24 add half a run per over."
+    },
+    {
+      "cat": "Scoreboard puzzles",
+      "prompt": "A batter is 48 off 30. What will the strike rate be after two dot balls?",
+      "options": [
+        "150",
+        "160",
+        "145"
+      ],
+      "fact": "The score stays 48 while balls faced rise to 32."
+    },
+    {
+      "cat": "Scoreboard puzzles",
+      "prompt": "A scorecard shows bowling figures 10–2–36–3 in overs, maidens, runs, wickets order. How many overs conceded runs to the bowler?",
+      "options": [
+        "8",
+        "7",
+        "6"
+      ],
+      "fact": "Two overs were maidens, leaving eight with runs charged."
+    },
+    {
+      "cat": "Scoreboard puzzles",
+      "prompt": "The target is 200. At 179, the batters score 6, 4, 2, 1 and 6. How many more to win?",
+      "options": [
+        "2",
+        "1",
+        "3"
+      ],
+      "fact": "Those shots add 19, bringing the score to 198."
+    },
+    {
+      "cat": "Scoreboard puzzles",
+      "prompt": "A side needs 30 from 15 balls. After a six and a dot, what is the new equation?",
+      "options": [
+        "24 off 13",
+        "24 off 14",
+        "25 off 13"
+      ],
+      "fact": "The six cuts the target by six. Both deliveries count."
+    },
+    {
+      "cat": "Warm-up",
+      "prompt": "How many legal balls are in a standard over?",
+      "options": [
+        "6",
+        "4",
+        "8"
+      ],
+      "fact": "Wides and no-balls add runs but don’t count towards the six."
+    }
+  ],
+  [
+    {
+      "cat": "Umpire’s call",
+      "prompt": "A batter is hit on the pad by a ball pitching outside leg stump. Can it be LBW?",
+      "options": [
+        "No",
+        "Yes, if it hits middle",
+        "Only if no shot was offered"
+      ],
+      "fact": "Pitching outside leg rules out LBW even if the ball would have hit the stumps."
+    },
+    {
+      "cat": "Umpire’s call",
+      "prompt": "A legal delivery hits the bat before the pad. Can the striker be LBW?",
+      "options": [
+        "No",
+        "Yes, if the edge is thin",
+        "Only against spin"
+      ],
+      "fact": "For LBW the ball must strike the person before touching the bat."
+    },
+    {
+      "cat": "Umpire’s call",
+      "prompt": "With no genuine shot attempted, can impact outside off stump still lead to LBW?",
+      "options": [
+        "Yes, if the other conditions are met",
+        "Never",
+        "Only in a Test"
+      ],
+      "fact": "Offering no genuine shot allows impact outside off to be considered."
+    },
+    {
+      "cat": "Umpire’s call",
+      "prompt": "A bowler oversteps and the striker edges to slip. Is the striker out caught?",
+      "options": [
+        "No",
+        "Yes",
+        "Only if the catch is clean"
+      ],
+      "fact": "A catch cannot dismiss a striker off a no-ball."
+    },
+    {
+      "cat": "Umpire’s call",
+      "prompt": "Which dismissal is possible on a no-ball?",
+      "options": [
+        "Run out",
+        "Bowled",
+        "Stumped"
+      ],
+      "fact": "Batters can still be run out while attempting a run."
+    },
+    {
+      "cat": "Umpire’s call",
+      "prompt": "The keeper breaks the wicket off a wide while the striker is out of the crease and not running. Which dismissal is possible?",
+      "options": [
+        "Stumped",
+        "Caught",
+        "LBW"
+      ],
+      "fact": "A wide can produce a stumping. The wide run still counts."
+    },
+    {
+      "cat": "Umpire’s call",
+      "prompt": "A legal delivery misses bat and body. The batters run two. What does the scorer record?",
+      "options": [
+        "Two byes",
+        "Two leg byes",
+        "Two runs to the striker"
+      ],
+      "fact": "Byes are extras when the ball passes without touching bat or person."
+    },
+    {
+      "cat": "Umpire’s call",
+      "prompt": "A genuine shot misses. The ball hits the pad and the pair run one safely. What is it?",
+      "options": [
+        "A leg bye",
+        "A bye",
+        "A single to the batter"
+      ],
+      "fact": "The ball touched the batter’s body during a genuine attempt to play."
+    },
+    {
+      "cat": "Umpire’s call",
+      "prompt": "A fielder catches a shot while touching the boundary rope. The ball never bounced. What is awarded?",
+      "options": [
+        "Six runs",
+        "Four runs",
+        "A wicket"
+      ],
+      "fact": "A fielder touching the boundary is grounded beyond it for this catch."
+    },
+    {
+      "cat": "Umpire’s call",
+      "prompt": "A catch is taken on the third ball. The batters crossed before the catch. Who faces the next ball under modern laws?",
+      "options": [
+        "The incoming batter",
+        "The non-striker",
+        "The captain chooses"
+      ],
+      "fact": "After a catch the new batter comes to the striker’s end, even if the pair crossed."
+    },
+    {
+      "cat": "Umpire’s call",
+      "prompt": "What must a batter ground beyond the popping crease to make good their ground?",
+      "options": [
+        "Part of the bat held in hand or the body",
+        "Both feet",
+        "The whole bat"
+      ],
+      "fact": "A grounded bat held by the batter can make the ground before the feet arrive."
+    },
+    {
+      "cat": "Umpire’s call",
+      "prompt": "An over ends with a wicket on its sixth legal ball. Who normally faces next after a bowled dismissal?",
+      "options": [
+        "The surviving non-striker",
+        "The new batter",
+        "The dismissed batter"
+      ],
+      "fact": "The next over starts from the opposite end."
+    },
+    {
+      "cat": "Umpire’s call",
+      "prompt": "A catch is juggled twice but never touches the ground. Can it be valid?",
+      "options": [
+        "Yes, once control is gained",
+        "No, only first-touch catches count",
+        "Only for the keeper"
+      ],
+      "fact": "A catch is completed when the fielder controls both the ball and their movement."
+    },
+    {
+      "cat": "Umpire’s call",
+      "prompt": "A legal ball brushes a stump, but neither bail comes off and no stump is knocked out. Is it bowled with normal bails in use?",
+      "options": [
+        "No",
+        "Yes",
+        "Only if the ball stops"
+      ],
+      "fact": "A wobbling bail alone does not put the wicket down."
+    },
+    {
+      "cat": "Umpire’s call",
+      "prompt": "A batter knocks off a bail with the bat while playing a legal delivery. What is the usual dismissal?",
+      "options": [
+        "Hit wicket",
+        "Bowled",
+        "Obstructing the field"
+      ],
+      "fact": "The striker broke their own wicket in the act of playing the ball."
+    },
+    {
+      "cat": "Umpire’s call",
+      "prompt": "A batter leaves the crease to attempt a run and the keeper breaks the wicket before they get back. Which dismissal applies?",
+      "options": [
+        "Run out",
+        "Stumped",
+        "Hit wicket"
+      ],
+      "fact": "Attempting a run distinguishes this from a stumping."
+    },
+    {
+      "cat": "Umpire’s call",
+      "prompt": "Which official normally judges a stumping on the field at the striker’s end?",
+      "options": [
+        "The striker’s end umpire",
+        "The bowler’s end umpire",
+        "The match referee"
+      ],
+      "fact": "The square-leg umpire has a side-on view of the crease."
+    },
+    {
+      "cat": "Umpire’s call",
+      "prompt": "What does an umpire signal by extending both arms horizontally?",
+      "options": [
+        "Wide",
+        "No-ball",
+        "Free hit"
+      ],
+      "fact": "A no-ball uses one extended arm. A wide uses both."
+    },
+    {
+      "cat": "Umpire’s call",
+      "prompt": "What does a raised open hand above the head signal when the ball misses bat and body and extras are scored?",
+      "options": [
+        "Byes",
+        "Leg byes",
+        "Four"
+      ],
+      "fact": "The bye signal is one raised open hand. Leg byes are signalled by touching a raised knee."
+    },
+    {
+      "cat": "Umpire’s call",
+      "prompt": "A bowler takes wickets on the last two balls of an over. Can the first ball of their next over complete a hat-trick?",
+      "options": [
+        "Yes",
+        "No, it must be one over",
+        "Only in an ODI"
+      ],
+      "fact": "The sequence follows that bowler’s consecutive deliveries."
+    },
+    {
+      "cat": "Umpire’s call",
+      "prompt": "Can one bowler bowl two complete consecutive overs in the same innings?",
+      "options": [
+        "No",
+        "Yes, from opposite ends",
+        "Only with the captain’s consent"
+      ],
+      "fact": "The laws prevent a bowler from bowling consecutive overs."
+    },
+    {
+      "cat": "Umpire’s call",
+      "prompt": "In a scheduled five-day Test starting on time, what first-innings lead allows the captain to enforce the follow-on?",
+      "options": [
+        "200 runs",
+        "150 runs",
+        "250 runs"
+      ],
+      "fact": "The threshold for a match of five days or more is 200."
+    },
+    {
+      "cat": "Umpire’s call",
+      "prompt": "Who chooses whether to enforce the follow-on when the required lead is reached?",
+      "options": [
+        "The captain of the side that batted first",
+        "The umpires",
+        "The captain of the trailing team"
+      ],
+      "fact": "The leading captain may choose to send the other side straight back in."
+    },
+    {
+      "cat": "Umpire’s call",
+      "prompt": "A fair delivery passes untouched, and the keeper misses it for four byes. How many runs are charged to the bowler?",
+      "options": [
+        "Zero",
+        "Four",
+        "One"
+      ],
+      "fact": "Byes increase the team score without increasing the bowler’s runs conceded."
+    },
+    {
+      "cat": "Warm-up",
+      "prompt": "What is a golden duck?",
+      "options": [
+        "Out on the first ball for zero",
+        "Six runs",
+        "A diving catch"
+      ],
+      "fact": "A batter who gets out for zero on their first delivery has a golden duck."
+    }
+  ],
+  [
+    {
+      "cat": "Skills and tactics",
+      "prompt": "A right-arm leg-spinner turns one into a right-hander instead of away. What is it?",
+      "options": [
+        "Googly",
+        "Flipper",
+        "Stock leg-break"
+      ],
+      "fact": "A googly reverses the usual direction of a leg-break."
+    },
+    {
+      "cat": "Skills and tactics",
+      "prompt": "Which variation turns away from a right-hander when delivered by a right-arm off-spinner?",
+      "options": [
+        "Doosra",
+        "Stock off-break",
+        "Inswinger"
+      ],
+      "fact": "The doosra spins the opposite way to the off-break."
+    },
+    {
+      "cat": "Skills and tactics",
+      "prompt": "Where does a well-directed yorker pitch?",
+      "options": [
+        "Near the batter’s toes",
+        "Halfway down the pitch",
+        "Just past the bowler"
+      ],
+      "fact": "The batter has little space to get under a yorker."
+    },
+    {
+      "cat": "Skills and tactics",
+      "prompt": "A ball curves towards the striker in the air. Which term fits best?",
+      "options": [
+        "Inswing",
+        "Leg-break",
+        "Outswing"
+      ],
+      "fact": "Swing happens in flight. Inswing brings the ball in."
+    },
+    {
+      "cat": "Skills and tactics",
+      "prompt": "Which delivery reaches the striker without pitching?",
+      "options": [
+        "Full toss",
+        "Half-volley",
+        "Long hop"
+      ],
+      "fact": "A full toss can be struck before it bounces."
+    },
+    {
+      "cat": "Skills and tactics",
+      "prompt": "Which shot usually uses a horizontal bat against a short, wide ball outside off?",
+      "options": [
+        "Cut",
+        "On-drive",
+        "Sweep"
+      ],
+      "fact": "The cut sends the ball square on the off side."
+    },
+    {
+      "cat": "Skills and tactics",
+      "prompt": "Which shot targets the leg side against a chest-high short ball?",
+      "options": [
+        "Pull",
+        "Cover drive",
+        "Late cut"
+      ],
+      "fact": "A pull redirects a short ball across the batter’s body."
+    },
+    {
+      "cat": "Skills and tactics",
+      "prompt": "Which shot often involves kneeling to hit spin towards square leg?",
+      "options": [
+        "Sweep",
+        "Uppercut",
+        "Straight drive"
+      ],
+      "fact": "A sweep takes the bat across the line of the ball."
+    },
+    {
+      "cat": "Skills and tactics",
+      "prompt": "Where would a captain place a catcher for a faint outside edge beside the keeper?",
+      "options": [
+        "First slip",
+        "Short leg",
+        "Mid-on"
+      ],
+      "fact": "First slip stands next to the keeper on the off side."
+    },
+    {
+      "cat": "Skills and tactics",
+      "prompt": "Which position is behind square near the off-side boundary?",
+      "options": [
+        "Deep third",
+        "Fine leg",
+        "Long-off"
+      ],
+      "fact": "Deep third covers late cuts and edges behind the slips."
+    },
+    {
+      "cat": "Skills and tactics",
+      "prompt": "Which player guards a straight lofted drive on the leg side near the rope?",
+      "options": [
+        "Long-on",
+        "Long-off",
+        "Deep point"
+      ],
+      "fact": "Long-on is deep on the leg side, beyond mid-on."
+    },
+    {
+      "cat": "Skills and tactics",
+      "prompt": "Where is silly point?",
+      "options": [
+        "Close on the off side",
+        "Deep on the leg side",
+        "Behind the keeper"
+      ],
+      "fact": "Silly point waits close to the bat for a popping catch."
+    },
+    {
+      "cat": "Skills and tactics",
+      "prompt": "Which close catcher is on the leg side, near the batter’s pads?",
+      "options": [
+        "Short leg",
+        "Gully",
+        "Silly mid-off"
+      ],
+      "fact": "Short leg often catches bat-pad deflections against spin."
+    },
+    {
+      "cat": "Skills and tactics",
+      "prompt": "Which fielding position is usually between slips and point?",
+      "options": [
+        "Gully",
+        "Cover",
+        "Midwicket"
+      ],
+      "fact": "Gully covers wider edges that fly square of the slips."
+    },
+    {
+      "cat": "Skills and tactics",
+      "prompt": "What is the main aim of a slower ball disguised with normal arm speed?",
+      "options": [
+        "Make the batter swing early",
+        "Increase bounce every time",
+        "Force a change of ends"
+      ],
+      "fact": "A change of pace can beat the batter’s timing."
+    },
+    {
+      "cat": "Skills and tactics",
+      "prompt": "Why play with soft hands against a seaming ball?",
+      "options": [
+        "Help an edge fall short",
+        "Make the ball fly further",
+        "Stop all swing"
+      ],
+      "fact": "Relaxed hands can take pace off an edge."
+    },
+    {
+      "cat": "Skills and tactics",
+      "prompt": "What does a nightwatchman protect a specialist batter from?",
+      "options": [
+        "A short spell before stumps",
+        "The opening toss",
+        "The second new ball only"
+      ],
+      "fact": "A lower-order player can bat through the risky last minutes of a day."
+    },
+    {
+      "cat": "Skills and tactics",
+      "prompt": "What is farming the strike?",
+      "options": [
+        "Keeping the stronger batter facing more balls",
+        "Taking every single",
+        "Changing the batting order"
+      ],
+      "fact": "A set batter may decline early singles when partnered by a tailender."
+    },
+    {
+      "cat": "Skills and tactics",
+      "prompt": "A batter advances to a spinner to reach the pitch of the ball. Why?",
+      "options": [
+        "Reduce the effect of turn",
+        "Give it longer to turn",
+        "Create reverse swing"
+      ],
+      "fact": "Meeting the ball just after it pitches gives it less time to deviate."
+    },
+    {
+      "cat": "Skills and tactics",
+      "prompt": "What is a ramp shot designed to use?",
+      "options": [
+        "The bowler’s pace",
+        "The pitch markings",
+        "The fielder’s throw"
+      ],
+      "fact": "The batter angles the bat to guide the ball over or past the keeper."
+    },
+    {
+      "cat": "Skills and tactics",
+      "prompt": "What does a cross-seam delivery change at release?",
+      "options": [
+        "The orientation of the seam",
+        "The length of the pitch",
+        "The fielding restrictions"
+      ],
+      "fact": "A ball landing on leather can bounce differently from one landing on the seam."
+    },
+    {
+      "cat": "Skills and tactics",
+      "prompt": "Which part of a conventional leg-spinner’s action generates most of the spin?",
+      "options": [
+        "Wrist and fingers",
+        "Front knee only",
+        "Non-bowling shoulder only"
+      ],
+      "fact": "Leg-spin is a form of wrist spin."
+    },
+    {
+      "cat": "Skills and tactics",
+      "prompt": "Why back up a throw behind the stumps?",
+      "options": [
+        "Stop overthrows",
+        "Appeal for LBW",
+        "Change the striker"
+      ],
+      "fact": "A second fielder can stop a throw that misses its target."
+    },
+    {
+      "cat": "Skills and tactics",
+      "prompt": "What is a pinch hitter sent in early to do?",
+      "options": [
+        "Score quickly against the field restrictions",
+        "Bat for a draw",
+        "Protect a new ball"
+      ],
+      "fact": "An attacking batter can exploit gaps while fewer fielders are deep."
+    },
+    {
+      "cat": "Warm-up",
+      "prompt": "What does LBW stand for?",
+      "options": [
+        "Leg before wicket",
+        "Left bat wide",
+        "Last ball win"
+      ],
+      "fact": "An umpire considers where the ball pitched, where it hit and whether it would have struck the stumps."
+    }
+  ],
+  [
+    {
+      "cat": "World Cups",
+      "prompt": "Which team did West Indies beat in the first men’s ODI World Cup final in 1975?",
+      "options": [
+        "Australia",
+        "England",
+        "India"
+      ],
+      "fact": "Australia fell 17 runs short at Lord’s."
+    },
+    {
+      "cat": "World Cups",
+      "prompt": "How long was each scheduled innings in the 1979 men’s World Cup final?",
+      "options": [
+        "60 overs",
+        "50 overs",
+        "55 overs"
+      ],
+      "fact": "The first three men’s editions used 60 overs per side."
+    },
+    {
+      "cat": "World Cups",
+      "prompt": "Which captain scored 175 not out against Zimbabwe in the 1983 World Cup?",
+      "options": [
+        "Kapil Dev",
+        "Clive Lloyd",
+        "Allan Border"
+      ],
+      "fact": "Kapil rescued India from 17 for five at Tunbridge Wells."
+    },
+    {
+      "cat": "World Cups",
+      "prompt": "Who was Player of the Match in the 1983 men’s World Cup final?",
+      "options": [
+        "Mohinder Amarnath",
+        "Kapil Dev",
+        "Sunil Gavaskar"
+      ],
+      "fact": "Amarnath made 26 and took three wickets for 12."
+    },
+    {
+      "cat": "World Cups",
+      "prompt": "Which city hosted the 1987 men’s World Cup final?",
+      "options": [
+        "Kolkata",
+        "Mumbai",
+        "Lahore"
+      ],
+      "fact": "Australia beat England at Eden Gardens."
+    },
+    {
+      "cat": "World Cups",
+      "prompt": "Who captained Pakistan to the 1992 World Cup title?",
+      "options": [
+        "Imran Khan",
+        "Wasim Akram",
+        "Javed Miandad"
+      ],
+      "fact": "Imran made 72 in the final against England."
+    },
+    {
+      "cat": "World Cups",
+      "prompt": "Which country co-hosted the 1992 men’s World Cup with Australia?",
+      "options": [
+        "New Zealand",
+        "South Africa",
+        "Sri Lanka"
+      ],
+      "fact": "The tournament was staged on both sides of the Tasman Sea."
+    },
+    {
+      "cat": "World Cups",
+      "prompt": "Who made an unbeaten century for Sri Lanka in the 1996 World Cup final?",
+      "options": [
+        "Aravinda de Silva",
+        "Sanath Jayasuriya",
+        "Arjuna Ranatunga"
+      ],
+      "fact": "De Silva scored 107 not out in Lahore."
+    },
+    {
+      "cat": "World Cups",
+      "prompt": "Which side tied with Australia in the 1999 World Cup semi-final?",
+      "options": [
+        "South Africa",
+        "Pakistan",
+        "New Zealand"
+      ],
+      "fact": "Both made 213. Australia advanced on Super Six ranking."
+    },
+    {
+      "cat": "World Cups",
+      "prompt": "Who scored 140 not out against India in the 2003 World Cup final?",
+      "options": [
+        "Ricky Ponting",
+        "Adam Gilchrist",
+        "Matthew Hayden"
+      ],
+      "fact": "Ponting hit eight sixes in Australia’s 359 for two."
+    },
+    {
+      "cat": "World Cups",
+      "prompt": "Who struck 149 in the 2007 men’s ODI World Cup final?",
+      "options": [
+        "Adam Gilchrist",
+        "Kumar Sangakkara",
+        "Michael Clarke"
+      ],
+      "fact": "The Australian keeper opened the batting against Sri Lanka."
+    },
+    {
+      "cat": "World Cups",
+      "prompt": "Who caught Misbah-ul-Haq to finish the 2007 men’s T20 World Cup final?",
+      "options": [
+        "Sreesanth",
+        "Yuvraj Singh",
+        "Rohit Sharma"
+      ],
+      "fact": "Sreesanth held the scoop at short fine leg."
+    },
+    {
+      "cat": "World Cups",
+      "prompt": "Which team won the 2009 men’s T20 World Cup at Lord’s?",
+      "options": [
+        "Pakistan",
+        "Sri Lanka",
+        "England"
+      ],
+      "fact": "Shahid Afridi hit an unbeaten 54 in the chase."
+    },
+    {
+      "cat": "World Cups",
+      "prompt": "Which Sri Lankan scored a century in the 2011 men’s World Cup final?",
+      "options": [
+        "Mahela Jayawardene",
+        "Tillakaratne Dilshan",
+        "Kumar Sangakkara"
+      ],
+      "fact": "Jayawardene finished unbeaten on 103."
+    },
+    {
+      "cat": "World Cups",
+      "prompt": "Who was Player of the Tournament at the 2011 men’s ODI World Cup?",
+      "options": [
+        "Yuvraj Singh",
+        "MS Dhoni",
+        "Gautam Gambhir"
+      ],
+      "fact": "Yuvraj scored 362 runs and took 15 wickets."
+    },
+    {
+      "cat": "World Cups",
+      "prompt": "Which bowler was Player of the Tournament at the 2015 men’s ODI World Cup?",
+      "options": [
+        "Mitchell Starc",
+        "Trent Boult",
+        "Mitchell Johnson"
+      ],
+      "fact": "Starc took 22 wickets for the champions."
+    },
+    {
+      "cat": "World Cups",
+      "prompt": "Who hit four straight sixes to win the 2016 men’s T20 World Cup final?",
+      "options": [
+        "Carlos Brathwaite",
+        "Marlon Samuels",
+        "Andre Russell"
+      ],
+      "fact": "West Indies needed 19 from the last over against England."
+    },
+    {
+      "cat": "World Cups",
+      "prompt": "Which New Zealand batter was run out on the last ball of the 2019 final’s Super Over?",
+      "options": [
+        "Martin Guptill",
+        "Jimmy Neesham",
+        "Kane Williamson"
+      ],
+      "fact": "Guptill went for a second run that would have won the cup."
+    },
+    {
+      "cat": "World Cups",
+      "prompt": "Who took the winning wicket in the 2017 Women’s ODI World Cup final?",
+      "options": [
+        "Anya Shrubsole",
+        "Katherine Brunt",
+        "Natalie Sciver"
+      ],
+      "fact": "Shrubsole bowled Rajeshwari Gayakwad to complete a six-wicket haul."
+    },
+    {
+      "cat": "World Cups",
+      "prompt": "Which team beat India in the 2020 Women’s T20 World Cup final at the MCG?",
+      "options": [
+        "Australia",
+        "England",
+        "New Zealand"
+      ],
+      "fact": "Alyssa Healy hit 75 in Australia’s victory."
+    },
+    {
+      "cat": "World Cups",
+      "prompt": "Who made 170 in the 2022 Women’s ODI World Cup final?",
+      "options": [
+        "Alyssa Healy",
+        "Beth Mooney",
+        "Meg Lanning"
+      ],
+      "fact": "Healy opened for Australia against England in Christchurch."
+    },
+    {
+      "cat": "World Cups",
+      "prompt": "Who made 137 in the 2023 men’s ODI World Cup final?",
+      "options": [
+        "Travis Head",
+        "Glenn Maxwell",
+        "David Warner"
+      ],
+      "fact": "Head and Marnus Labuschagne put on 192 for Australia."
+    },
+    {
+      "cat": "World Cups",
+      "prompt": "Who bowled the final over of India’s 2024 men’s T20 World Cup win?",
+      "options": [
+        "Hardik Pandya",
+        "Jasprit Bumrah",
+        "Arshdeep Singh"
+      ],
+      "fact": "Pandya dismissed David Miller and Kagiso Rabada in that over."
+    },
+    {
+      "cat": "World Cups",
+      "prompt": "Which team won its first Women’s T20 World Cup in 2024?",
+      "options": [
+        "New Zealand",
+        "South Africa",
+        "West Indies"
+      ],
+      "fact": "The White Ferns beat South Africa in Dubai."
+    },
+    {
+      "cat": "Warm-up",
+      "prompt": "A batter hits the ball straight over the boundary without it bouncing. How many runs?",
+      "options": [
+        "6",
+        "4",
+        "8"
+      ],
+      "fact": "If the ball touched the ground inside the field after the hit, it would usually be a four."
+    }
+  ],
+  [
+    {
+      "cat": "India and the IPL",
+      "prompt": "Which team won the inaugural IPL final off the last ball in 2008?",
+      "options": [
+        "Rajasthan Royals",
+        "Chennai Super Kings",
+        "Kings XI Punjab"
+      ],
+      "fact": "Shane Warne’s Royals chased down 164 in Navi Mumbai."
+    },
+    {
+      "cat": "India and the IPL",
+      "prompt": "Where was the entire 2009 IPL played?",
+      "options": [
+        "South Africa",
+        "UAE",
+        "England"
+      ],
+      "fact": "Deccan Chargers won the final in Johannesburg."
+    },
+    {
+      "cat": "India and the IPL",
+      "prompt": "Who scored 158 not out in the first IPL match?",
+      "options": [
+        "Brendon McCullum",
+        "Chris Gayle",
+        "Sourav Ganguly"
+      ],
+      "fact": "McCullum opened for Kolkata against Bangalore in 2008."
+    },
+    {
+      "cat": "India and the IPL",
+      "prompt": "Which team did Chris Gayle face when he hit 175 not out in the 2013 IPL?",
+      "options": [
+        "Pune Warriors India",
+        "Delhi Daredevils",
+        "Mumbai Indians"
+      ],
+      "fact": "Gayle’s innings helped Bangalore reach 263 for five."
+    },
+    {
+      "cat": "India and the IPL",
+      "prompt": "Which captain led Kolkata to IPL titles in 2012 and 2014?",
+      "options": [
+        "Gautam Gambhir",
+        "Shreyas Iyer",
+        "Dinesh Karthik"
+      ],
+      "fact": "Gambhir led successful chases in both finals."
+    },
+    {
+      "cat": "India and the IPL",
+      "prompt": "Who scored 973 runs in the 2016 IPL season?",
+      "options": [
+        "Virat Kohli",
+        "David Warner",
+        "AB de Villiers"
+      ],
+      "fact": "Kohli hit four hundreds during that season."
+    },
+    {
+      "cat": "India and the IPL",
+      "prompt": "Who captained the team that beat Bangalore in the 2016 IPL final?",
+      "options": [
+        "David Warner",
+        "Rohit Sharma",
+        "MS Dhoni"
+      ],
+      "fact": "Warner led Sunrisers Hyderabad to an eight-run win."
+    },
+    {
+      "cat": "India and the IPL",
+      "prompt": "Which side lost the 2017 IPL final by just one run?",
+      "options": [
+        "Rising Pune Supergiant",
+        "Chennai Super Kings",
+        "Kolkata Knight Riders"
+      ],
+      "fact": "Mumbai defended 129 against Pune in Hyderabad."
+    },
+    {
+      "cat": "India and the IPL",
+      "prompt": "Who hit an unbeaten 117 in the 2018 IPL final?",
+      "options": [
+        "Shane Watson",
+        "Suresh Raina",
+        "Ambati Rayudu"
+      ],
+      "fact": "Watson powered Chennai past Hyderabad."
+    },
+    {
+      "cat": "India and the IPL",
+      "prompt": "Which bowler defended two runs off the last ball of the 2019 IPL final?",
+      "options": [
+        "Lasith Malinga",
+        "Jasprit Bumrah",
+        "Krunal Pandya"
+      ],
+      "fact": "Malinga trapped Shardul Thakur LBW to win by one run."
+    },
+    {
+      "cat": "India and the IPL",
+      "prompt": "Which team won the IPL in its debut season in 2022?",
+      "options": [
+        "Gujarat Titans",
+        "Lucknow Super Giants",
+        "Rajasthan Royals"
+      ],
+      "fact": "Hardik Pandya led Gujarat to victory in Ahmedabad."
+    },
+    {
+      "cat": "India and the IPL",
+      "prompt": "Who hit a six and a four off the last two balls of the 2023 IPL final?",
+      "options": [
+        "Ravindra Jadeja",
+        "Shivam Dube",
+        "MS Dhoni"
+      ],
+      "fact": "Chennai needed ten from two against Mohit Sharma."
+    },
+    {
+      "cat": "India and the IPL",
+      "prompt": "Who won the Purple Cap in IPL 2024?",
+      "options": [
+        "Harshal Patel",
+        "Jasprit Bumrah",
+        "Varun Chakravarthy"
+      ],
+      "fact": "Patel took 24 wickets for Punjab Kings."
+    },
+    {
+      "cat": "India and the IPL",
+      "prompt": "Who scored the most runs in the 2024 IPL season?",
+      "options": [
+        "Virat Kohli",
+        "Ruturaj Gaikwad",
+        "Travis Head"
+      ],
+      "fact": "Kohli won the Orange Cap with 741 runs."
+    },
+    {
+      "cat": "India and the IPL",
+      "prompt": "Which team won the first Women’s Premier League in 2023?",
+      "options": [
+        "Mumbai Indians",
+        "Delhi Capitals",
+        "UP Warriorz"
+      ],
+      "fact": "Harmanpreet Kaur’s side chased 132 in the final."
+    },
+    {
+      "cat": "India and the IPL",
+      "prompt": "Who captained the 2024 Women’s Premier League champions?",
+      "options": [
+        "Smriti Mandhana",
+        "Meg Lanning",
+        "Harmanpreet Kaur"
+      ],
+      "fact": "Mandhana led Bangalore to an eight-wicket victory."
+    },
+    {
+      "cat": "India and the IPL",
+      "prompt": "Where did Anil Kumble take all ten wickets in a Test innings in 1999?",
+      "options": [
+        "Delhi",
+        "Chennai",
+        "Kolkata"
+      ],
+      "fact": "Kumble took 10 for 74 against Pakistan at Feroz Shah Kotla."
+    },
+    {
+      "cat": "India and the IPL",
+      "prompt": "Who partnered VVS Laxman in a 376-run stand at Eden Gardens in 2001?",
+      "options": [
+        "Rahul Dravid",
+        "Sachin Tendulkar",
+        "Sourav Ganguly"
+      ],
+      "fact": "Dravid made 180 as India fought back after following on."
+    },
+    {
+      "cat": "India and the IPL",
+      "prompt": "Against which team did Virender Sehwag make India’s first Test triple hundred?",
+      "options": [
+        "Pakistan",
+        "South Africa",
+        "Australia"
+      ],
+      "fact": "Sehwag scored 309 in Multan in 2004."
+    },
+    {
+      "cat": "India and the IPL",
+      "prompt": "Who was the first Indian to take a Test hat-trick?",
+      "options": [
+        "Harbhajan Singh",
+        "Irfan Pathan",
+        "Anil Kumble"
+      ],
+      "fact": "Harbhajan took three in three against Australia in Kolkata in 2001."
+    },
+    {
+      "cat": "India and the IPL",
+      "prompt": "Which Indian bowler began the 2006 Karachi Test with a first-over hat-trick?",
+      "options": [
+        "Irfan Pathan",
+        "Zaheer Khan",
+        "Sreesanth"
+      ],
+      "fact": "Pathan struck with balls four, five and six."
+    },
+    {
+      "cat": "India and the IPL",
+      "prompt": "Which ground hosted Rohit Sharma’s ODI score of 264?",
+      "options": [
+        "Eden Gardens",
+        "Wankhede Stadium",
+        "Chinnaswamy Stadium"
+      ],
+      "fact": "Rohit made 264 against Sri Lanka in Kolkata in 2014."
+    },
+    {
+      "cat": "India and the IPL",
+      "prompt": "Who hit 171 not out against Australia in the 2017 Women’s World Cup semi-final?",
+      "options": [
+        "Harmanpreet Kaur",
+        "Mithali Raj",
+        "Smriti Mandhana"
+      ],
+      "fact": "Kaur’s innings took India to 281 in a shortened game."
+    },
+    {
+      "cat": "India and the IPL",
+      "prompt": "Who hit the winning boundary in India’s 2021 Gabba Test chase?",
+      "options": [
+        "Rishabh Pant",
+        "Shubman Gill",
+        "Cheteshwar Pujara"
+      ],
+      "fact": "Pant finished unbeaten on 89 as India chased 328."
+    },
+    {
+      "cat": "Warm-up",
+      "prompt": "Who is called the Hitman in this collection?",
+      "options": [
+        "Rohit Sharma",
+        "Virat Kohli",
+        "MS Dhoni"
+      ],
+      "fact": "Look under the stats on each card for a player nickname or speciality."
+    }
+  ],
+  [
+    {
+      "cat": "World cricket",
+      "prompt": "Who recorded match figures of 19 for 90 at Old Trafford in 1956?",
+      "options": [
+        "Jim Laker",
+        "Shane Warne",
+        "Fred Trueman"
+      ],
+      "fact": "Laker took nine wickets in the first innings and ten in the second."
+    },
+    {
+      "cat": "World cricket",
+      "prompt": "Against whom did Brian Lara score 400 not out in 2004?",
+      "options": [
+        "England",
+        "Australia",
+        "Pakistan"
+      ],
+      "fact": "Lara batted for West Indies in Antigua."
+    },
+    {
+      "cat": "World cricket",
+      "prompt": "Who was the first bowler to reach 800 Test wickets?",
+      "options": [
+        "Muttiah Muralitharan",
+        "Shane Warne",
+        "Anil Kumble"
+      ],
+      "fact": "Murali reached 800 with his last ball in Test cricket."
+    },
+    {
+      "cat": "World cricket",
+      "prompt": "Which country did Sir Richard Hadlee represent?",
+      "options": [
+        "New Zealand",
+        "England",
+        "South Africa"
+      ],
+      "fact": "The New Zealand all-rounder became the first bowler to 400 Test wickets."
+    },
+    {
+      "cat": "World cricket",
+      "prompt": "How many runs did Don Bradman need in his last Test innings to finish with an average of 100?",
+      "options": [
+        "4",
+        "1",
+        "10"
+      ],
+      "fact": "A duck left him with 6,996 runs in 70 dismissals."
+    },
+    {
+      "cat": "World cricket",
+      "prompt": "Who bowled Bradman for a duck in his final Test innings?",
+      "options": [
+        "Eric Hollies",
+        "Jim Laker",
+        "Alec Bedser"
+      ],
+      "fact": "The England leg-spinner struck at The Oval in 1948."
+    },
+    {
+      "cat": "World cricket",
+      "prompt": "Which batter faced Shane Warne’s famous Ball of the Century in 1993?",
+      "options": [
+        "Mike Gatting",
+        "Graham Gooch",
+        "Alec Stewart"
+      ],
+      "fact": "It pitched outside leg and hit off stump at Old Trafford."
+    },
+    {
+      "cat": "World cricket",
+      "prompt": "Which two teams played the first tied Test in 1960?",
+      "options": [
+        "Australia and West Indies",
+        "India and Australia",
+        "England and West Indies"
+      ],
+      "fact": "The match ended with a run-out in Brisbane."
+    },
+    {
+      "cat": "World cricket",
+      "prompt": "Which city hosted the second tied Test in 1986?",
+      "options": [
+        "Chennai",
+        "Mumbai",
+        "Sydney"
+      ],
+      "fact": "India and Australia finished level in what was then Madras."
+    },
+    {
+      "cat": "World cricket",
+      "prompt": "Which ground hosted the first men’s Test in 1877?",
+      "options": [
+        "Melbourne Cricket Ground",
+        "Lord’s",
+        "Sydney Cricket Ground"
+      ],
+      "fact": "Australia beat England by 45 runs in Melbourne."
+    },
+    {
+      "cat": "World cricket",
+      "prompt": "Which two teams contested the first men’s day-night Test in 2015?",
+      "options": [
+        "Australia and New Zealand",
+        "England and Australia",
+        "Pakistan and West Indies"
+      ],
+      "fact": "They played with a pink ball in Adelaide."
+    },
+    {
+      "cat": "World cricket",
+      "prompt": "Where was the first World Test Championship final played in 2021?",
+      "options": [
+        "Southampton",
+        "London",
+        "Birmingham"
+      ],
+      "fact": "New Zealand beat India at the Hampshire Bowl."
+    },
+    {
+      "cat": "World cricket",
+      "prompt": "Who captained the first World Test Championship winners?",
+      "options": [
+        "Kane Williamson",
+        "Brendon McCullum",
+        "Tim Southee"
+      ],
+      "fact": "Williamson and Ross Taylor completed the chase in 2021."
+    },
+    {
+      "cat": "World cricket",
+      "prompt": "Who scored 163 in the 2023 World Test Championship final?",
+      "options": [
+        "Travis Head",
+        "Steve Smith",
+        "Usman Khawaja"
+      ],
+      "fact": "Head shared a 285-run stand with Smith at The Oval."
+    },
+    {
+      "cat": "World cricket",
+      "prompt": "Which two nations play for the Border–Gavaskar Trophy?",
+      "options": [
+        "India and Australia",
+        "India and England",
+        "Australia and New Zealand"
+      ],
+      "fact": "It honours Allan Border and Sunil Gavaskar."
+    },
+    {
+      "cat": "World cricket",
+      "prompt": "Which two countries play Test cricket for the Trans-Tasman Trophy?",
+      "options": [
+        "Australia and New Zealand",
+        "England and New Zealand",
+        "Australia and South Africa"
+      ],
+      "fact": "The Tasman Sea separates the two rivals."
+    },
+    {
+      "cat": "World cricket",
+      "prompt": "Who hit six sixes in an over against the Netherlands at the 2007 ODI World Cup?",
+      "options": [
+        "Herschelle Gibbs",
+        "Yuvraj Singh",
+        "AB de Villiers"
+      ],
+      "fact": "Gibbs hit every ball of a Daan van Bunge over for six."
+    },
+    {
+      "cat": "World cricket",
+      "prompt": "Which bowler did Yuvraj Singh hit for six sixes in Durban in 2007?",
+      "options": [
+        "Stuart Broad",
+        "Andrew Flintoff",
+        "James Anderson"
+      ],
+      "fact": "Yuvraj reached fifty from 12 balls in that T20 World Cup match."
+    },
+    {
+      "cat": "World cricket",
+      "prompt": "Which South African made a 31-ball ODI century against West Indies in 2015?",
+      "options": [
+        "AB de Villiers",
+        "Hashim Amla",
+        "Faf du Plessis"
+      ],
+      "fact": "De Villiers finished with 149 off 44 balls in Johannesburg."
+    },
+    {
+      "cat": "World cricket",
+      "prompt": "Who was the first player to score a double century in women’s ODIs?",
+      "options": [
+        "Belinda Clark",
+        "Amelia Kerr",
+        "Charlotte Edwards"
+      ],
+      "fact": "Clark scored 229 not out against Denmark in 1997."
+    },
+    {
+      "cat": "World cricket",
+      "prompt": "Who scored 232 not out and took five wickets in the same ODI in 2018?",
+      "options": [
+        "Amelia Kerr",
+        "Ellyse Perry",
+        "Sophie Devine"
+      ],
+      "fact": "Kerr produced both feats for New Zealand against Ireland."
+    },
+    {
+      "cat": "World cricket",
+      "prompt": "Which bowler took four wickets in four balls against South Africa at the 2007 World Cup?",
+      "options": [
+        "Lasith Malinga",
+        "Chaminda Vaas",
+        "Muttiah Muralitharan"
+      ],
+      "fact": "Malinga’s four wickets came across two overs in Guyana."
+    },
+    {
+      "cat": "World cricket",
+      "prompt": "Who was the first fast bowler to take 700 Test wickets?",
+      "options": [
+        "James Anderson",
+        "Stuart Broad",
+        "Glenn McGrath"
+      ],
+      "fact": "Anderson dismissed Kuldeep Yadav for number 700 in 2024."
+    },
+    {
+      "cat": "World cricket",
+      "prompt": "Which New Zealand spinner took all ten wickets in a Test innings in Mumbai in 2021?",
+      "options": [
+        "Ajaz Patel",
+        "Daniel Vettori",
+        "Mitchell Santner"
+      ],
+      "fact": "Patel took 10 for 119 in India’s first innings."
+    },
+    {
+      "cat": "Warm-up",
+      "prompt": "How many wickets make a bowling hat-trick?",
+      "options": [
+        "3",
+        "2",
+        "4"
+      ],
+      "fact": "The bowler must take wickets with three consecutive deliveries."
+    }
+  ]
+]
